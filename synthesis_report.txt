@@ -1,0 +1,522 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Apr 24 11:03:40 2025
+# Process ID         : 15212
+# Current directory  : E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.runs/synth_1
+# Command line       : vivado.exe -log image_selector_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source image_selector_top.tcl
+# Log file           : E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.runs/synth_1/image_selector_top.vds
+# Journal file       : E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.runs/synth_1\vivado.jou
+# Running On         : Anubhav
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 5 5600H with Radeon Graphics         
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 7887 MB
+# Swap memory        : 12884 MB
+# Total Virtual      : 20772 MB
+# Available Virtual  : 9337 MB
+#-----------------------------------------------------------
+source image_selector_top.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/utils_1/imports/synth_1/image_selector_top.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/utils_1/imports/synth_1/image_selector_top.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top image_selector_top -part xc7a100ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100ti'
+INFO: [Device 21-403] Loading part xc7a100ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
+INFO: [Synth 8-7075] Helper process launched with PID 17400
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1043.523 ; gain = 466.863
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'start_internal', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:111]
+INFO: [Synth 8-11241] undeclared symbol 'finish_ps', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:151]
+WARNING: [Synth 8-6901] identifier 'start_partial_sum' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:22]
+WARNING: [Synth 8-6901] identifier 'partials_conv2' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:23]
+WARNING: [Synth 8-6901] identifier 'start_pool1' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:42]
+WARNING: [Synth 8-6901] identifier 'conv2_done_all_d' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:82]
+WARNING: [Synth 8-6901] identifier 'conv2_done_all' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:82]
+WARNING: [Synth 8-6901] identifier 'conv2_done_all' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:83]
+WARNING: [Synth 8-6901] identifier 'conv2_done_all_d' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn.sv:83]
+INFO: [Synth 8-11241] undeclared symbol 'start_c1', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:79]
+INFO: [Synth 8-11241] undeclared symbol 'start_pool1', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:80]
+INFO: [Synth 8-11241] undeclared symbol 'start_c2', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:81]
+INFO: [Synth 8-11241] undeclared symbol 'start_partial_sum', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:82]
+INFO: [Synth 8-11241] undeclared symbol 'start_pool2', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:83]
+INFO: [Synth 8-11241] undeclared symbol 'start_fc1', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:84]
+INFO: [Synth 8-11241] undeclared symbol 'start_fc2', assumed default net type 'wire' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:85]
+WARNING: [Synth 8-6901] identifier 'conv1_done_all' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:43]
+WARNING: [Synth 8-6901] identifier 'POOL1_finish' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:44]
+WARNING: [Synth 8-6901] identifier 'conv2_done_all' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:45]
+WARNING: [Synth 8-6901] identifier 'psum_finish' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:46]
+WARNING: [Synth 8-6901] identifier 'pool2_finish' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:47]
+WARNING: [Synth 8-6901] identifier 'fc1_finish' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:48]
+WARNING: [Synth 8-6901] identifier 'fc2_finish' is used before its declaration [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:49]
+INFO: [Synth 8-6157] synthesizing module 'image_selector_top' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'top_module_bnn_fsm' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'conv_1' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_1.sv:3]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_1.sv:37]
+INFO: [Synth 8-6155] done synthesizing module 'conv_1' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_1.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'conv_2' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_2.sv:3]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_2.sv:37]
+INFO: [Synth 8-6155] done synthesizing module 'conv_2' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_2.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'pool1' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/pool1.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'pool1' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/pool1.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'partial_sum' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/partial_sum.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'partial_sum' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/partial_sum.sv:7]
+INFO: [Synth 8-6157] synthesizing module 'pool2' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/pool2.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'pool2' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/pool2.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'fc1' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc1.sv:2]
+WARNING: [Synth 8-324] index 32 out of range [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc1.sv:37]
+WARNING: [Synth 8-324] index 32 out of range [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc1.sv:59]
+INFO: [Synth 8-6155] done synthesizing module 'fc1' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc1.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'fc2' [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc2.sv:1]
+WARNING: [Synth 8-324] index 10 out of range [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc2.sv:25]
+INFO: [Synth 8-155] case statement is not full and has no default [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc2.sv:34]
+INFO: [Synth 8-6155] done synthesizing module 'fc2' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/fc2.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'top_module_bnn_fsm' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/top_module_bnn_fsm.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'image_selector_top' (0#1) [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:3]
+WARNING: [Synth 8-6014] Unused sequential element temp_sum_reg was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_1.sv:50]
+WARNING: [Synth 8-6014] Unused sequential element temp_sum_reg was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/conv_2.sv:50]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[0] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[1] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[2] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[3] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[4] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[5] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[6] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[7] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[8] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element scores_reg[9] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:163]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[0] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[1] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[2] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[3] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[4] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[5] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[6] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[7] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[8] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+WARNING: [Synth 8-6014] Unused sequential element digits_reg[9] was removed.  [E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.srcs/sources_1/new/image_selector_top.sv:164]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:55 ; elapsed = 00:01:00 . Memory (MB): peak = 3009.238 ; gain = 2432.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:56 ; elapsed = 00:01:02 . Memory (MB): peak = 3009.238 ; gain = 2432.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:56 ; elapsed = 00:01:02 . Memory (MB): peak = 3009.238 ; gain = 2432.578
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 3009.238 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/anubh/Downloads/Nexys-4-DDR-Master.xdc]
+Finished Parsing XDC File [C:/Users/anubh/Downloads/Nexys-4-DDR-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/anubh/Downloads/Nexys-4-DDR-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/image_selector_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/image_selector_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.065 . Memory (MB): peak = 3009.238 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.914 . Memory (MB): peak = 3009.238 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:37 ; elapsed = 00:01:43 . Memory (MB): peak = 3009.238 ; gain = 2432.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:37 ; elapsed = 00:01:43 . Memory (MB): peak = 3009.238 ; gain = 2432.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:37 ; elapsed = 00:01:43 . Memory (MB): peak = 3009.238 ; gain = 2432.578
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6702] IncrSynth : Design change found in an area of the design that prevents previous synthesis information being used, Reverting to default synthesis
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:02:07 ; elapsed = 00:02:17 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:02:07 ; elapsed = 00:02:17 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'conv_1'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'conv_2'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'partial_sum'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fc1'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'fc2'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'top_module_bnn_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                 COMPUTE |                              010 |                               01
+                    DONE |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'conv_1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+                 COMPUTE |                              010 |                               01
+                    DONE |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'conv_2'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0001 |                               00
+              ACCUMULATE |                             0010 |                               01
+                BINARIZE |                             0100 |                               10
+                    DONE |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'partial_sum'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                             0001 |                               00
+              ACCUMULATE |                             0010 |                               01
+                BINARIZE |                             0100 |                               10
+                    DONE |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'fc1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              001 |                               00
+              ACCUMULATE |                              010 |                               01
+                    DONE |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'fc2'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                        000010000 |                             0000
+                   CONV1 |                        000100000 |                             0001
+                   POOL1 |                        000001000 |                             0010
+                   CONV2 |                        000000001 |                             0011
+                    PSUM |                        000000010 |                             0100
+                   POOL2 |                        000000100 |                             0101
+                     FC1 |                        100000000 |                             0110
+                     FC2 |                        001000000 |                             0111
+                    DONE |                        010000000 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'top_module_bnn_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:06:06 ; elapsed = 00:06:27 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : Design change found in an area of the design that prevents previous synthesis information being used
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 3     
+	   2 Input   10 Bit       Adders := 512   
+	   2 Input    9 Bit       Adders := 32    
+	   2 Input    8 Bit       Adders := 10    
+	   2 Input    5 Bit       Adders := 1056  
+	   2 Input    4 Bit       Adders := 2144  
+	   2 Input    3 Bit       Adders := 2080  
++---XORs : 
+	   2 Input      1 Bit         XORs := 4794  
++---Registers : 
+	               32 Bit    Registers := 2     
+	               10 Bit    Registers := 512   
+	                9 Bit    Registers := 32    
+	                8 Bit    Registers := 20    
+	                5 Bit    Registers := 8192  
+	                4 Bit    Registers := 35    
+	                3 Bit    Registers := 1024  
+	                1 Bit    Registers := 12888 
++---Muxes : 
+	   4 Input   32 Bit        Muxes := 2     
+	   3 Input   32 Bit        Muxes := 1     
+	   4 Input   10 Bit        Muxes := 512   
+	   9 Input    9 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 8     
+	   4 Input    9 Bit        Muxes := 32    
+	   3 Input    8 Bit        Muxes := 10    
+	   2 Input    8 Bit        Muxes := 42    
+	   2 Input    4 Bit        Muxes := 26    
+	   3 Input    4 Bit        Muxes := 32    
+	   2 Input    3 Bit        Muxes := 536   
+	   3 Input    3 Bit        Muxes := 1024  
+	   2 Input    2 Bit        Muxes := 4805  
+	   4 Input    1 Bit        Muxes := 6     
+	   2 Input    1 Bit        Muxes := 14038 
+	   3 Input    1 Bit        Muxes := 11331 
+	  10 Input    1 Bit        Muxes := 23    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[15].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[14].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[13].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[11].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[10].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[9].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[8].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[6].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[4].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[2].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[12].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[7].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[5].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[3].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[1].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv1_layer[0].conv1_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[7].conv2_unit[7].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[7].conv2_unit[6].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[7].conv2_unit[5].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[7].conv2_unit[4].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[7].conv2_unit[3].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[7].conv2_unit[2].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[7].conv2_unit[1].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[5].conv2_unit[1].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[5].conv2_unit[0].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[19].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[18].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[17].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[16].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[15].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[14].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[13].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[12].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[11].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[10].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[9].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[8].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[7].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[6].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[5].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[4].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[3].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[2].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[1].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[3].conv2_unit[0].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[1].conv2_unit[1].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[1].conv2_unit[0].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[0].conv2_unit[3].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[0].conv2_unit[2].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[0].conv2_unit[1].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\conv2_layer[0].conv2_unit[0].conv2_inst /\fmap_padded_reg[0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[3][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[3][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[3][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[3][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[2][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[2][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[2][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[2][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[1][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[1][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[1][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[1][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[0][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[0][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[0][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[4].conv2_inst /\partial_sums_reg[0][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[3][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[3][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[3][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[3][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[2][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[2][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[2][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[2][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[1][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[1][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[1][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[1][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[0][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[0][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[0][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[3].conv2_inst /\partial_sums_reg[0][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[3][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[3][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[3][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[3][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[2][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[2][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[2][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[2][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[1][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[1][2][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[1][1][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[1][0][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[0][3][0] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\conv2_layer[12].conv2_unit[2].conv2_inst /\partial_sums_reg[0][2][0] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:16:27 ; elapsed = 00:17:52 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:16:41 ; elapsed = 00:18:19 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:16:53 ; elapsed = 00:18:38 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:17:29 ; elapsed = 00:19:17 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:17:47 ; elapsed = 00:19:39 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:17:47 ; elapsed = 00:19:40 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:18:18 ; elapsed = 00:20:12 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:18:18 ; elapsed = 00:20:13 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:18:21 ; elapsed = 00:20:15 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:18:21 ; elapsed = 00:20:16 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |  1672|
+|3     |LUT1   | 10597|
+|4     |LUT2   | 12886|
+|5     |LUT3   |  6735|
+|6     |LUT4   |  8141|
+|7     |LUT5   |  4520|
+|8     |LUT6   | 30222|
+|9     |MUXF7  |  3953|
+|10    |MUXF8  |  1617|
+|11    |FDCE   |     8|
+|12    |FDPE   |     1|
+|13    |FDRE   | 53918|
+|14    |FDSE   |   531|
+|15    |IBUF   |     7|
+|16    |OBUF   |    13|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:18:21 ; elapsed = 00:20:16 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:16:55 ; elapsed = 00:19:52 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+Synthesis Optimization Complete : Time (s): cpu = 00:18:22 ; elapsed = 00:20:22 . Memory (MB): peak = 4423.246 ; gain = 3846.586
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 4423.246 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 7242 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.043 . Memory (MB): peak = 4423.246 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d5232c0b
+INFO: [Common 17-83] Releasing license: Synthesis
+163 Infos, 41 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:18:49 ; elapsed = 00:21:11 . Memory (MB): peak = 4423.246 ; gain = 4053.645
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.217 . Memory (MB): peak = 4423.246 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/Projects/BNN_MNIST_Classifier_V2/BNN_MNIST_Classifier_V2.runs/synth_1/image_selector_top.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 4423.246 ; gain = 0.000
+INFO: [Vivado 12-24828] Executing command : report_utilization -file image_selector_top_utilization_synth.rpt -pb image_selector_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Apr 24 11:25:23 2025...

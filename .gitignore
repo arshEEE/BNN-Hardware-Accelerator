@@ -1,0 +1,25 @@
+# Vivado auto-generated folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.Xil/
+*.webtalk/
+*.data/
+*.vivado/
+
+# Vivado project file
+# *.xpr
+
+# Log and temp files
+*.log
+*.jou
+*.str
+*.tmp
+*.backup
+
+# Other
+*.wdb
+*.zip
+*.tar.gz
